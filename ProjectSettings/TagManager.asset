@@ -1,0 +1,63 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - Enemy
+  - Taxi
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 2058941659
+    locked: 0
+  - name: Road
+    uniqueID: 3889063531
+    locked: 0
+  - name: Object
+    uniqueID: 1909044893
+    locked: 0
+  - name: Player
+    uniqueID: 3144412717
+    locked: 0
+  - name: Enemies
+    uniqueID: 1963941929
+    locked: 0
+  - name: UI
+    uniqueID: 1362720919
+    locked: 0

@@ -1,0 +1,16 @@
+fileFormatVersion: 2
+guid: f771880970471f744a1de27ad7c4fd46
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - sfxSource: {instanceID: 0}
+  - musicSource: {instanceID: 0}
+  - menuStartSfx: {fileID: 8300000, guid: bc58eb7cad95ef04da057b1caaf65d5d, type: 3}
+  - trafficLoop: {fileID: 8300000, guid: 534a78b7dd0b68e46a25c364cea70f34, type: 3}
+  - honkSfx: {fileID: 8300000, guid: 95f4c7b13e8be074bae1d78ea914e699, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
